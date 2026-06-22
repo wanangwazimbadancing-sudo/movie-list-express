@@ -1,0 +1,10 @@
+import express from "express";
+import movieRoutes from "./Routes/movieRoutes.js"; // Import the movie routes
+const app = express();
+
+
+const PORT = process.env.PORT || 3000; // Use the PORT environment variable if available, otherwise default to 3000
+
+app.use("/movies", movieRoutes); // Use the movie routes for the /movies endpoint
+
+app.listen(3000,()=>{console.log( `am listening at port  ${PORT}`)});
